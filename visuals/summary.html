@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>BC-India AI Grid Forecast 2026-2030 — Summary</title>
+<style>body{font-family:sans-serif;max-width:1000px;margin:2em auto;padding:0 1em;color:#111}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #999;padding:4px 8px;text-align:right}
+th{background:#e3f2fd}td:first-child,th:first-child{text-align:left}
+h1{font-size:1.4em}h2{font-size:1.1em;margin-top:1.5em}.note{background:#fff8e1;border:1px solid #f9a825;padding:0.8em}
+code{background:#f5f5f5;padding:0 3px}ul{line-height:1.5}</style></head>
+<body>
+<h1>BC &lt;-&gt; India AI-Compute Grid Forecast 2026-2030 — Summary</h1>
+<p>Offline dashboard. All numbers from <code>datasets/bc_india_ai_grid_forecast_2026_2030.csv</code>
+(45 rows: 5 years x 3 IT loads x 3 PUE scenarios), sourced only from verified official figures in
+<code>SOURCES_VERIFIED.md</code> (accessed 2026-11-27). No external resources are loaded by this page.</p>
+<h2>Key facts (verified)</h2>
+<ul>
+<li>BC Hydro RS 1600: 6.79 cents/kWh + $13.83/kW per billing period; blended 8.684 cents/kWh at 100% load factor.</li>
+<li>BC AI / data-centre allocation: up to 400 MW in the first two years. A 250 MW IT load at PUE 1.29 draws 322.5 MW — 80.62% of it.</li>
+<li>BC demand +20% by 2030, +50% by 2050; peak +44% by 2050. Site C: 1100 MW / 5,100 GWh per year.</li>
+<li>India total capacity 532,740 MW (31 Mar 2026); coal 41.7%, solar 28.2%, wind 10.5%, hydro 9.7%, nuclear 1.6%; non-fossil 53.2%.</li>
+<li>IEA: global data-centre electricity 415 TWh (2024) to ~945 TWh (2030); PUE 1.41 to 1.29.</li>
+<li>Same AI load emits ~30x more CO2 on the India grid average (0.675 kg/kWh) than on the BC grid average (22.8 tCO2e/GWh = 0.0228 kg/kWh).</li>
+</ul>
+<h2>2026 results (100% load factor)</h2>
+<table><tr><th>IT load (MW)</th><th>PUE</th><th>Facility (MW)</th><th>Annual (MWh)</th><th>BC cost CAD/yr (RS 1600)</th><th>BC CO2 (t/yr, 2025 EEIF)</th><th>India CO2 (t/yr, 0.675)</th><th>CO2 ratio</th><th>% of 400 MW allocation</th></tr>
+<tr><td>10</td><td>1.29</td><td>12.9</td><td>113,004</td><td>$9,813,267</td><td>2,576</td><td>76,278</td><td>29.61x</td><td>3.23%</td></tr><tr><td>10</td><td>1.41</td><td>14.1</td><td>123,516</td><td>$10,726,129</td><td>2,816</td><td>83,373</td><td>29.61x</td><td>3.52%</td></tr><tr><td>10</td><td>1.54</td><td>15.4</td><td>134,904</td><td>$11,715,063</td><td>3,076</td><td>91,060</td><td>29.61x</td><td>3.85%</td></tr><tr><td>50</td><td>1.29</td><td>64.5</td><td>565,020</td><td>$49,066,337</td><td>12,882</td><td>381,388</td><td>29.61x</td><td>16.12%</td></tr><tr><td>50</td><td>1.41</td><td>70.5</td><td>617,580</td><td>$53,630,647</td><td>14,081</td><td>416,866</td><td>29.61x</td><td>17.62%</td></tr><tr><td>50</td><td>1.54</td><td>77.0</td><td>674,520</td><td>$58,575,317</td><td>15,379</td><td>455,301</td><td>29.61x</td><td>19.25%</td></tr><tr><td>250</td><td>1.29</td><td>322.5</td><td>2,825,100</td><td>$245,331,684</td><td>64,412</td><td>1,906,942</td><td>29.61x</td><td>80.62%</td></tr><tr><td>250</td><td>1.41</td><td>352.5</td><td>3,087,900</td><td>$268,153,236</td><td>70,404</td><td>2,084,332</td><td>29.61x</td><td>88.12%</td></tr><tr><td>250</td><td>1.54</td><td>385.0</td><td>3,372,600</td><td>$292,876,584</td><td>76,895</td><td>2,276,505</td><td>29.61x</td><td>96.25%</td></tr></table>
+<div class="note"><strong>Not verified — not modelled:</strong> BC Hydro RS 1830 numeric charges (secondary-reported 6.58 cents/kWh blended is an unverified placeholder only); India electricity tariff (no official schedule found); marginal emission factors; interconnection-queue totals; data-centre load factor other than 100%. See <code>ASSUMPTIONS_REGISTER.md</code> (items N1-N12).</div>
+<h2>Source citations (plain text — no links)</h2>
+<ul>
+<li>BC Hydro General service rates page: app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/non-residential-rates/general-service-rates.html</li>
+<li>BC Hydro 2025 IRP summary: bchydro.com/toolbar/about/strategies-plans-regulatory/supply-operations/long-term-electricity-planning/integrated-resource-plan.html</li>
+<li>Government of BC news release 30 Jan 2026: archive.news.gov.bc.ca/releases/news_releases_2024-2028/2026ECS0005-000095.htm</li>
+<li>Government of BC EEIF page: www2.gov.bc.ca/gov/content/environment/climate-change/data/electricity</li>
+<li>Ministry of Power (India) Power Sector at a Glance: powermin.gov.in/static/uploads/2026/05/79a76e18613c2bfed12b37f426da5c39.pdf</li>
+<li>CEA NEP 2022-32 via PIB: pib.gov.in/PressReleaseIframePage.aspx?PRID=1928750&amp;reg=3&amp;lang=1</li>
+<li>IEA Energy and AI: iea.org/reports/energy-and-ai</li>
+<li>CEA CO2 Baseline Database: cea.nic.in (secondary-cited)</li>
+</ul>
+<p>Generated 2026-11-27 by scripts/make_visuals.py from the verified CSV. Chart files: grid_bottleneck_forecast.png/.svg, pue_tco_comparison.png/.svg, architecture.svg.</p>
+</body></html>
